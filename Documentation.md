@@ -95,7 +95,7 @@ and javascript objects are freshly created.
 
 # Suggested table structure
 
-* table - factor
+## * table - factor
 
 column            ---               type       ---             details
 
@@ -113,7 +113,7 @@ x_co_ordinate	---	        double		---	not null
 
 y_co_ordinate	---	        double	---		not null
 
-* table - linkage
+## * table - linkage
 
 column			---	type		---	details
 
