@@ -96,20 +96,34 @@ and javascript objects are freshly created.
 # Suggested table structure
 
 * table - factor
+
 column				type			details
+
 id_factor			long			primary key
+
 name 				varchar			not null
+
 value				double			--
+
 description			varchar			--
+
 code				varchar			--
+
 x_co_ordinate		        double			not null
+
 y_co_ordinate		        double			not null
 
 * table - linkage
+
 column				type			details
+
 id_linkage			long			primary key
+
 fk_id_from_factor	        long			foreign key referencing factor table
+
 fk_id_to_factor		        long			foreign key referencing factor table
+
 type				double			not null
+
 weight				double			--
 
