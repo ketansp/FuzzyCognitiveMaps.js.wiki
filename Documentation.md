@@ -1,4 +1,4 @@
-## FuzzyCognitiveMaps.js
+__## FuzzyCognitiveMaps.js
 
 * loadMaps() - A method to convert maps json string into javascript objects and draw factors and linkages accordingly
 on canvas.
@@ -97,9 +97,9 @@ and javascript objects are freshly created.
 
 * table - factor
 
-column				type			details
+column                          type                    details
 
-id_factor			long			primary key
+id_factor                       long                    primary key
 
 name 				varchar			not null
 
