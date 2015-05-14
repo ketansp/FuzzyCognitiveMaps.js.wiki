@@ -11,4 +11,4 @@
 
 ![](https://www.googledrive.com/host/0B_TC4Knf9wUKeFpqNlBWZk9rY2c)
 
-# [Create your own fuzzy cognitive map here](https://www.googledrive.com/host/0B_TC4Knf9wUKSWxueFFXZGNJNzg)
+# [Fuzzy cognitive map playground](https://www.googledrive.com/host/0B_TC4Knf9wUKSWxueFFXZGNJNzg)
