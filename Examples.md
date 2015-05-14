@@ -10,3 +10,5 @@
 # [Population and Economics](https://www.googledrive.com/host/0B_TC4Knf9wUKT1N2UnFxOFlCa3M)
 
 ![](https://www.googledrive.com/host/0B_TC4Knf9wUKeFpqNlBWZk9rY2c)
+
+# [Create your own fuzzy cognitive map here](https://www.googledrive.com/host/0B_TC4Knf9wUKSWxueFFXZGNJNzg)
