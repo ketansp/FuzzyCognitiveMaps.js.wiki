@@ -10,3 +10,5 @@ Whereas fuzzy logic tells us that relationships can have intermediate values as 
 can be easily integrated in any web applications as it consumes and produces structured data in json format.
 
 The library is available under MIT License.
+
+[Create your own fuzzy cognitive map here](https://www.googledrive.com/host/0B_TC4Knf9wUKSWxueFFXZGNJNzg)
