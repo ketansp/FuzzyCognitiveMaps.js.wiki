@@ -11,4 +11,4 @@ can be easily integrated in any web applications as it consumes and produces str
 
 The library is available under MIT License.
 
-[Create your own fuzzy cognitive map here](https://www.googledrive.com/host/0B_TC4Knf9wUKSWxueFFXZGNJNzg)
+[See it live here!](http://htmlpreview.github.io/?https://github.com/ketansp/FuzzyCognitiveMaps.js/blob/master/fuzzyCognitiveMaps.html)
